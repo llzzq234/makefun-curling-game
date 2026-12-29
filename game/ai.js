@@ -15,7 +15,7 @@ const AI = (() => {
     } else if (myBest && myBest.d < 40) {
       targetX = house.x - 70; targetY = house.y + (Math.random() < 0.5 ? -55 : 55); weight = 0.97; // guard
     }
-    const err = () => (Math.random() + Math.random() - 1) * 14;
+    const err = () => (Math.random() + Math.random() - 1) * 12;
     return { targetX: targetX + err(), targetY: targetY + err(), weight: weight * (0.97 + Math.random() * 0.06), spin: Math.random() < 0.5 ? -1 : 1 };
   }
   return { chooseShot };
